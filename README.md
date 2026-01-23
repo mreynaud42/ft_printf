@@ -8,6 +8,7 @@ The goal of this project is to handle formatted output for a set of mandatory co
 
 This project focuses on variadic functions, format parsing, and memory management, providing experience in handling complex function arguments and output formatting in C.
 
+
 ## Instructions
 
 ### Compilation
@@ -27,3 +28,10 @@ Once compiled, you can use the ft_printf function by including its header:
 ```
 
 and calling it similarly to the standard printf function for the supported conversion specifiers.
+
+
+## Resources
+
+- The official 42 subject PDF and documentation
+- man Manual pages (man) for printf
+
